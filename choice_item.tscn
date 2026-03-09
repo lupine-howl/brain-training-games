@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://cx83xpsnkkha0"]
+
+[ext_resource type="Texture2D" uid="uid://bptx7s4a2tpuj" path="res://icon.svg" id="1_5tll5"]
+[ext_resource type="Script" uid="uid://b1h77bttbtfs" path="res://choice_item.gd" id="1_83f38"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_outvb"]
+size = Vector2(128, 128)
+
+[node name="ChoiceItem" type="Area2D"]
+script = ExtResource("1_83f38")
+drift_speed = 200.0
+
+[node name="Icon" type="Sprite2D" parent="."]
+texture = ExtResource("1_5tll5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_outvb")

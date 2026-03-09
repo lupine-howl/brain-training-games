@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://ucce70lnpoim"]
+
+[ext_resource type="Script" uid="uid://bgiu5p0e8euj2" path="res://game_2.gd" id="1_me4bl"]
+[ext_resource type="PackedScene" uid="uid://cx83xpsnkkha0" path="res://choice_item.tscn" id="2_h2xay"]
+[ext_resource type="Texture2D" uid="uid://hrh4oektgixt" path="res://callander-old-graveyard-trossachs-8.webp" id="3_pylxb"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_me4bl")
+choice_item = ExtResource("2_h2xay")
+num_decoys = 4
+preview_seconds = 3.0
+
+[node name="Background" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-8, 311)
+texture = ExtResource("3_pylxb")
